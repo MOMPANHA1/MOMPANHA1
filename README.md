@@ -4,10 +4,9 @@
 ### Junior Web Developer ❤️ 
 
 I'm a passionate Web Developer from Cambodia 🇰🇭.
-I enjoy building modern web applications,
-REST APIs, and responsive user interfaces.
+I enjoy building modern web applications, and responsive user interfaces.
 
-- 🔭 Currently working on Full-Stack projects
+- 🔭 Currently working on Frontend projects
 - 🌱 Learning Software Architecture & DevOps
 - 💻 Focus: Frontend Development
 - 📍 Phnom Penh, Cambodia
